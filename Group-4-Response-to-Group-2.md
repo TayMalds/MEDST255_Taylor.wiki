@@ -1,3 +1,7 @@
+How "Free" Is Our Culture?
+
+
+
 In response to Group 2's question, "How 'free' is our culture", I believe our culture is not really free. We pay for everything. As the group had explained, copyright is something that restricts our culture. This doesn't necessarily have to be bad when taking circumstance into consideration. The RIAA is an organization that controls the copyright laws for music. They are the ones who monitor copyright infringement and sue those who breach the laws. From the examples from the reading and the presentation, it proves that even our own ideas can have a price tag, which Jessie Jordan had figured out the hard way.    
 
 
